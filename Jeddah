@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدينة جدة</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        direction: rtl;
+    }
+    header {
+        background-color: #0077b6;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+    nav {
+        background-color: #023e8a;
+        overflow: hidden;
+    }
+    nav a {
+        float: right;
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 14px 20px;
+        text-decoration: none;
+    }
+    nav a:hover {
+        background-color: #0077b6;
+    }
+    main {
+        padding: 20px;
+    }
+    h2, h3 {
+        color: #023e8a;
+        margin-top: 40px;
+    }
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .gallery div {
+        margin: 10px;
+        text-align: center;
+    }
+    .gallery img {
+        width: 200px;
+        height: 150px;
+        border-radius: 8px;
+    }
+    iframe {
+        width: 100%;
+        height: 400px;
+        margin-top: 10px;
+        border-radius: 8px;
+    }
+    form {
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 500px;
+    }
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+    input[type="submit"] {
+        background-color: #0077b6;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+    input[type="submit"]:hover {
+        background-color: #023e8a;
+    }
+    footer {
+        text-align: center;
+        padding: 10px;
+        background-color: #023e8a;
+        color: white;
+        margin-top: 20px;
+    }
+    section {
+        margin-bottom: 50px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>مدينة جدة</h1>
+</header>
+
+<nav>
+    <a href="#contact">نموذج تواصل</a>
+    <a href="#gallery">معرض الصور</a>
+    <a href="#distinguish">ما يميز المدينة</a>
+    <a href="#location">الموقع الجغرافي وأهميته</a>
+    <a href="#reserves">وجود المحميات الطبيعية</a>
+    <a href="#wildlife">الطيور والحيوانات</a>
+    <a href="#nature">طبيعتها ومناخها</a>
+    <a href="#intro">مقدمة عن المدينة</a>
+</nav>
+
+<main>
+
+<!-- مقدمة عن المدينة -->
+<section id="intro">
+    <h2>مقدمة عن المدينة</h2>
+    <p>المدينة تعتبر من أهم المدن في المملكة، وتمتاز بتاريخها العريق وثقافتها الغنية. تشهد المدينة تطوراً حضرياً كبيراً مع الحفاظ على تراثها وعاداتها القديمة، مما يجعلها وجهة سياحية وثقافية مميزة.</p>
+    <iframe src="https://www.youtube.com/embed/ukysTabdvvk" title="مقدمة عن جدة" allowfullscreen></iframe>
+</section>
+
+<!-- طبيعتها ومناخها -->
+<section id="nature">
+    <h2>طبيعتها ومناخها</h2>
+    <p>تتمتع المدينة بتنوع طبيعي يجمع بين المناطق الصحراوية والهضاب وبعض المناطق الخضراء، مما يتيح للزوار الاستمتاع بالطبيعة الخلابة. المناخ فيها صحراوي حار صيفاً وبارد شتاءً مع انخفاض الأمطار، مما يؤثر على طبيعة الحياة البرية والنباتية فيها.</p>
+</section>
+
+<!-- الطيور والحيوانات -->
+<section id="wildlife">
+    <h2>الطيور والحيوانات الموجودة فيها</h2>
+    <p>تعتبر المدينة موطناً للعديد من الطيور والحيوانات:</p>
+    <h3>الطيور:</h3>
+    <div class="gallery">
+        <div>
+            <p>النورس</p>
+            <img src="https://i.imgur.com/Gfpcu6N.jpeg" alt="النورس">
+        </div>
+        <div>
+            <p>القصر</p>
+            <img src="https://i.imgur.com/gla2SVl_d.png?maxwidth=720&fidelity=high" alt="القصر">
+        </div>
+        <div>
+            <p>الهدهد</p>
+            <img src="https://i.imgur.com/zMROs1D.jpeg" alt="الهدهد">
+        </div>
+    </div>
+    <h3>الحيوانات:</h3>
+    <div class="gallery">
+        <div>
+            <p>الأرنب البري</p>
+            <img src="https://i.imgur.com/ZpDmd8N_d.png?maxwidth=682&fidelity=high" alt="الأرنب البري">
+        </div>
+        <div>
+            <p>القط البري</p>
+            <img src="https://i.imgur.com/kEyyQNi_d.png?maxwidth=1170&fidelity=high" alt="القط البري">
+        </div>
+        <div>
+            <p>الثعلب البري</p>
+            <img src="https://i.imgur.com/Iq3YynW_d.png?maxwidth=1170&fidelity=high" alt="الثعلب البري">
+        </div>
+    </div>
+</section>
+
+<!-- وجود المحميات الطبيعية -->
+<section id="reserves">
+    <h2>وجود المحميات الطبيعية</h2>
+    <p>تضم المدينة عدداً من المحميات الطبيعية التي تحافظ على التنوع البيولوجي، مثل محمية [اسم المحمية]، والتي تهدف لحماية النباتات والحيوانات البرية والطيور النادرة.</p>
+</section>
+
+<!-- الموقع الجغرافي وأهميته -->
+<section id="location">
+    <h2>الموقع الجغرافي وأهميته</h2>
+    <p>تقع المدينة في موقع استراتيجي يربط بين مناطق المملكة المختلفة، ما يجعلها مركزاً تجارياً وسياحياً مهماً. الموقع يسهل التنقل بين المدن الكبرى ويجعلها نقطة جذب للاستثمارات والمشاريع الاقتصادية.</p>
+</section>
+
+<!-- ما يميز المدينة -->
+<section id="distinguish">
+    <h2>ما يميز المدينة</h2>
+    <p>تتميز المدينة بجمعها بين التراث والحداثة، وبتنوعها البيئي والثقافي، كما أنها تحتضن فعاليات سياحية وتراثية على مدار السنة. الأسواق التقليدية، المعالم التاريخية، والطبيعة الساحرة كلها تجعل المدينة وجهة محبوبة للزوار والمواطنين على حد سواء.</p>
+    <iframe src="https://www.youtube.com/embed/Y_O2NoNIOic" title="ما يميز جدة" allowfullscreen></iframe>
+    <h3>جدة التاريخية</h3>
+    <iframe src="https://www.youtube.com/embed/Y_O2NoNIOic" title="جدة التاريخية" allowfullscreen></iframe>
+</section>
+
+<!-- معرض الصور -->
+<section id="gallery">
+    <h2>معرض الصور</h2>
+    <div class="gallery">
+        <img src="https://i.imgur.com/Gfpcu6N.jpeg" alt="النورس">
+        <img src="https://i.imgur.com/gla2SVl_d.png?maxwidth=720&fidelity=high" alt="القصر">
+        <img src="https://i.imgur.com/zMROs1D.jpeg" alt="الهدهد">
+        <img src="https://i.imgur.com/ZpDmd8N_d.png?maxwidth=682&fidelity=high" alt="الأرنب البري">
+        <img src="https://i.imgur.com/kEyyQNi_d.png?maxwidth=1170&fidelity=high" alt="القط البري">
+        <img src="https://i.imgur.com/Iq3YynW_d.png?maxwidth=1170&fidelity=high" alt="الثعلب البري">
+        <img src="https://i.imgur.com/34oEdeu.jpeg" alt="جدة التاريخية">
+        <img src="https://i.imgur.com/5eH0t61_d.png?maxwidth=828&fidelity=high" alt="جدة التاريخية">
+    </div>
+</section>
+
+<!-- نموذج تواصل -->
+<section id="contact">
+    <h2>نموذج تواصل</h2>
+    <form action="#" method="post">
+        <label>الاسم:</label>
+        <input type="text" name="name" required>
+        <label>البريد الإلكتروني:</label>
+        <input type="email" name="email" required>
+        <label>الموضوع:</label>
+        <input type="text" name="subject" required>
+        <label>الرسالة:</label>
+        <textarea name="message" rows="5" required></textarea>
+        <input type="submit" value="إرسال">
+    </form>
+</section>
+
+<!-- المراجع -->
+<section id="references">
+    <h2>المراجع</h2>
+    <ol>
+        <li>الهيئة العامة للسياحة والتراث الوطني، المملكة العربية السعودية.</li>
+        <li>وزارة البيئة والمياه والزراعة، المملكة العربية السعودية.</li>
+        <li>كتاب “جغرافية المملكة العربية السعودية”، د. محمد القحطاني.</li>
+        <li>موسوعة الطيور والحيوانات في شبه الجزيرة العربية، دار الفكر العربي.</li>
+        <li>موقع Lonely Planet – Saudi Arabia Travel Guide.</li>
+        <li>موقع National Geographic – Wildlife of Saudi Arabia.</li>
+        <li>وكالة الأنباء السعودية (SPA) – تقارير بيئية وسياحية.</li>
+    </ol>
+</section>
+
+</main>
+
+<footer>
+    <p>جميع الحقوق محفوظة &copy; 2025</p>
+</footer>
+
+</body>
+</html>
